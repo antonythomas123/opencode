@@ -10,10 +10,17 @@
     "Other"
   ],
   "activationEvents": [
-    "onCommand:opencode.addModel"
+    "onCommand:opencode.addModel",
+    "onStartupFinished"
   ],
   "main": "./dist/extension.js",
   "contributes": {
+    "languageModelChatProviders": [
+      {
+        "vendor": "opencode",
+        "displayName": "OpenCode AI"
+      }
+    ],
     "commands": [
       {
         "command": "opencode.helloWorld",
@@ -22,6 +29,10 @@
       {
         "command": "opencode.addModel",
         "title": "OpenCode AI: Add Model"
+      },
+      {
+        "command": "opencode.manageModels",
+        "title": "OpenCode AI: Manage Models"
       }
     ]
   },
